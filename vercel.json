@@ -1,0 +1,15 @@
+{
+  "projectSettings": {
+    "framework": "nextjs",
+    "sourceFilesOutsideRootDirectory": false
+  },
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "env": {
+    "NEXT_PUBLIC_APP_NAME": "ContextShield AI",
+    "NEXT_PUBLIC_APP_VERSION": "0.1.0"
+  },
+  "envPrefix": "NEXT_PUBLIC_"
+}
